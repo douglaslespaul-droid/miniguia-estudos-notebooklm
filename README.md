@@ -1,155 +1,284 @@
-# miniguia-estudos-notebooklm
+# 📚 Caderno Temático com NotebookLM
 
-# Caderno Temático - Campo Harmônico e Harmonia Funcional
+## Campo Harmônico e Harmonia Funcional
 
-## Objetivo
+### 🎯 Objetivo
 
-Estudar os fundamentos de Campo Harmônico e Harmonia Funcional utilizando o NotebookLM como ferramenta de apoio ao aprendizado.
+Este projeto foi desenvolvido como parte do desafio da DIO utilizando o NotebookLM como ferramenta de aprendizagem ativa.
 
-Objetivos específicos:
-
-* Compreender a formação dos campos harmônicos.
-* Identificar funções harmônicas.
-* Entender progressões de acordes.
-* Aplicar os conceitos em composição e análise musical.
+O objetivo foi compreender os conceitos de Campo Harmônico e Harmonia Funcional, explorando a construção dos acordes, suas funções dentro da tonalidade e recursos utilizados na composição musical.
 
 ---
 
-# Fontes Utilizadas
+# 📖 Fontes Utilizadas
 
-1. Campo Harmônico e Harmonia Funcional - Álvaro Fusco e Gabriel Niguez
-2. Material complementar inserido no NotebookLM
-3. Exercícios práticos presentes nas fontes
+As seguintes fontes foram adicionadas ao NotebookLM:
+
+1. PDF: Campo Harmônico e Harmonia Funcional
+2. Vídeo: A Harmonia Genial de Djavan
+3. Vídeo: Dominando o Campo Harmônico
+4. Vídeo: Harmonia Funcional Aula 1
+5. Vídeo: Harmonia Funcional Aula 2
+6. Vídeo: Harmonia Funcional Aula 3
 
 ---
 
-# Engenharia de Prompts
+# 🤖 Engenharia de Prompts
 
 ## Prompt 1
 
-"Explique Campo Harmônico para uma pessoa que está começando a estudar música."
+**Pergunta:**
 
-### Resultado
+> Crie um resumo completo de Campo Harmônico e Harmonia Funcional em até 500 palavras.
 
-Obtive uma explicação simplificada sobre a formação dos acordes dentro de uma tonalidade.
+### Resultado Obtido
+
+Aprendi que o Campo Harmônico é uma família de acordes gerada a partir de uma escala por meio do empilhamento de terças.
+
+A Harmonia Funcional estuda o papel de cada acorde dentro da tonalidade através de três funções principais:
+
+* Tônica (repouso)
+* Subdominante (afastamento)
+* Dominante (tensão)
+
+Também compreendi conceitos avançados como:
+
+* Dominantes Secundários
+* SubV7
+* Cadências
+* Empréstimo Modal
 
 ---
 
 ## Prompt 2
 
-"Qual a diferença entre Campo Harmônico Maior e Menor?"
+**Pergunta:**
 
-### Resultado
+> Crie um glossário com os principais conceitos estudados.
 
-Foi possível entender como a alteração dos graus modifica as funções dos acordes.
+### Resultado Obtido
+
+Foi gerado um glossário contendo os termos fundamentais para compreender a linguagem harmônica da música tonal.
 
 ---
 
 ## Prompt 3
 
-"Explique as funções Tônica, Subdominante e Dominante usando exemplos."
+**Pergunta:**
 
-### Resultado
+> Explique as funções Tônica, Subdominante e Dominante usando exemplos em Dó Maior.
 
-A resposta mostrou claramente as relações de tensão e repouso.
+### Resultado Obtido
+
+Utilizando o tom de Dó Maior:
+
+* Tônica → C7M
+* Subdominante → F7M
+* Dominante → G7
+
+Compreendi como essas funções criam sensação de repouso, movimento e tensão.
 
 ---
 
-# Dificuldades Encontradas
+## Prompt 4
 
-* Algumas respostas iniciais estavam muito técnicas.
-* Foi necessário simplificar os prompts.
-* Perguntas mais específicas produziram resultados melhores.
+**Pergunta:**
+
+> Monte um mapa mental textual sobre Campo Harmônico e Harmonia Funcional.
+
+### Resultado Obtido
+
+O mapa mental organizou os conceitos em blocos:
+
+* Campo Harmônico
+* Harmonia Funcional
+* Cadências
+* Recursos Harmônicos
+* Aplicações Práticas
 
 ---
 
-# Miniguia de Estudos
+## Prompt 5
 
-## Resumo
+**Pergunta:**
 
-O Campo Harmônico é o conjunto de acordes gerados a partir de uma escala.
+> Crie 15 perguntas de revisão com gabarito.
 
-Na tonalidade de Dó Maior:
+### Resultado Obtido
 
-C - Dm - Em - F - G - Am - B°
+Foi criado um conjunto de questões para reforçar a fixação do conteúdo estudado.
 
-Cada acorde exerce uma função dentro da música.
+---
 
-As três funções principais são:
+# ⚠️ Dificuldades Encontradas
+
+Durante os testes, algumas respostas iniciais estavam muito técnicas.
+
+Para melhorar os resultados foi necessário:
+
+* Reformular perguntas.
+* Solicitar exemplos práticos.
+* Pedir explicações voltadas para iniciantes.
+* Solicitar resumos e glossários.
+
+Esses ajustes produziram respostas mais claras e úteis para o aprendizado.
+
+---
+
+# 📚 Miniguia de Estudos
+
+## Campo Harmônico
+
+Campo Harmônico é o conjunto de acordes gerados a partir de uma escala.
+
+Os acordes são construídos através do empilhamento de terças.
+
+### Campo Harmônico Maior
+
+| Grau | Tipo          |
+| ---- | ------------- |
+| I    | Maior 7M      |
+| II   | Menor 7       |
+| III  | Menor 7       |
+| IV   | Maior 7M      |
+| V    | Dominante 7   |
+| VI   | Menor 7       |
+| VII  | Meio-Diminuto |
+
+---
+
+## Harmonia Funcional
+
+A Harmonia Funcional estuda as sensações produzidas pelos acordes dentro de uma tonalidade.
+
+### Função Tônica
+
+Representa:
+
+* Repouso
+* Estabilidade
+* Conclusão
+
+Exemplos:
+
+* C7M
+* Em7
+* Am7
+
+---
+
+### Função Subdominante
+
+Representa:
+
+* Movimento
+* Afastamento
+* Suspensão leve
+
+Exemplos:
+
+* F7M
+* Dm7
+
+---
+
+### Função Dominante
+
+Representa:
+
+* Tensão
+* Instabilidade
+* Expectativa de resolução
+
+Exemplos:
+
+* G7
+* Bm7(b5)
+
+---
+
+## Progressão Funcional Clássica
+
+C7M → F7M → G7 → C7M
+
+Esta sequência demonstra:
+
+Repouso → Movimento → Tensão → Resolução
+
+---
+
+# 📘 Glossário
+
+### Campo Harmônico
+
+Família de acordes originada de uma escala.
+
+### Harmonia Funcional
+
+Estudo das funções dos acordes dentro da tonalidade.
 
 ### Tônica
 
-Sensação de estabilidade e repouso.
-
-Exemplos:
-
-* C
-* Am
+Centro tonal e sensação de repouso.
 
 ### Subdominante
 
-Função de preparação.
-
-Exemplos:
-
-* Dm
-* F
+Função de preparação e movimento.
 
 ### Dominante
 
 Função de tensão e resolução.
 
-Exemplos:
+### Sensível
 
-* G
-* B°
+Sétimo grau da escala que possui forte atração pela tônica.
 
----
+### Trítono
 
-## Glossário
+Intervalo responsável pela tensão característica do acorde dominante.
 
-### Campo Harmônico
+### Dominante Secundário
 
-Conjunto de acordes derivados de uma escala.
+Acorde dominante utilizado para preparar outros graus do campo harmônico.
 
-### Tríade
+### SubV7
 
-Acorde formado por três notas.
-
-### Tétrade
-
-Acorde formado por quatro notas.
-
-### Tônica
-
-Centro tonal da música.
-
-### Dominante
-
-Função responsável por gerar tensão.
-
-### Cadência
-
-Sequência de acordes que cria sensação de conclusão.
+Substituto do acorde dominante tradicional.
 
 ### Empréstimo Modal
 
-Uso de acordes provenientes de modos paralelos.
+Uso de acordes provenientes de modos paralelos para enriquecer a harmonia.
 
 ---
 
-## Prompts Reutilizáveis
+# 🔍 Perguntas de Revisão
 
-* Explique este conceito de forma simples.
+1. O que é Campo Harmônico?
+2. Como os acordes são construídos?
+3. Quais são as três funções harmônicas?
+4. O que caracteriza a função dominante?
+5. O que é a nota sensível?
+6. O que é um dominante secundário?
+7. O que é um SubV7?
+8. O que é empréstimo modal?
+9. Qual a função da cadência perfeita?
+10. O que é uma substituição diatônica?
+
+---
+
+# 🚀 Prompts Reutilizáveis
+
+* Explique este conceito para iniciantes.
 * Crie exemplos práticos em violão.
-* Mostre progressões harmônicas famosas.
-* Crie exercícios de fixação.
+* Monte um mapa mental textual.
+* Crie exercícios sobre o tema.
 * Gere perguntas para revisão.
-* Explique a função harmônica de cada acorde.
 * Analise esta sequência de acordes.
+* Explique a função harmônica de cada acorde.
+* Crie um resumo em tópicos.
 
 ---
 
-# Conclusão
+# ✅ Conclusão
 
-O NotebookLM facilitou a organização do conhecimento e a compreensão dos conceitos de Campo Harmônico e Harmonia Funcional, permitindo criar um material de consulta rápida para estudos futuros.
+O NotebookLM mostrou-se uma excelente ferramenta para organizar conhecimento e aprofundar o estudo de Campo Harmônico e Harmonia Funcional. Através da interação com IA foi possível consolidar conceitos teóricos, gerar materiais de revisão e compreender a lógica por trás das progressões harmônicas utilizadas na música popular.
